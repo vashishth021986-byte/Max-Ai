@@ -1,0 +1,7 @@
+{
+  "name": "Max AI",
+  "description": "Voice-enabled personal AI assistant named Max that calls you Boss, executes phone commands, controls hotspot, volume, flashlight, calls, apps, and chat replies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
